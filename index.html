@@ -287,6 +287,50 @@
             </div>
         </section>
 
+        <div class="atelier-wrapper">
+            <div class="atelier-intro">
+                <span class="maison-subtitle">Atelier &amp; Comunidad</span>
+                <h2>La Experiencia Sensorial Maison WM</h2>
+                <p>Explora nuestras familias olfativas y descubre las citas favoritas de nuestros clientes.</p>
+            </div>
+
+            <div class="atelier-grid">
+                <section id="essence-section" class="atelier-card">
+                    <h3>Cata Visual de Esencias</h3>
+                    <p class="card-description">Selecciona una familia aromática para visualizar su tonalidad
+                        característica.</p>
+
+                    <div id="essence-circle" class="essence-circle"></div>
+
+                    <div class="essence-buttons">
+                        <button type="button" id="btn-green">Herbal (Verde)</button>
+                        <button type="button" id="btn-blue">Marina (Azul)</button>
+                        <button type="button" id="btn-red">Especiada (Rojo)</button>
+                    </div>
+                </section>
+
+                <section id="fragrances-section" class="atelier-card">
+                    <h3>Notas de Nuestros Clientes</h3>
+                    <p class="card-description">Vota tus pensamientos favoritos sobre el arte de la perfumería o deja el
+                        tuyo.</p>
+
+                    <form id="fragrance-form" class="maison-form">
+                        <div class="input-row">
+                            <label for="input-phrase" class="sr-only">Tu cita o fragancia</label>
+                            <input type="text" id="input-phrase" placeholder="Escribe una frase o perfume...">
+
+                            <label for="input-likes" class="sr-only">Valoración inicial</label>
+                            <input type="number" id="input-likes" placeholder="Likes" min="0">
+                        </div>
+                        <button type="submit">Publicar Nota</button>
+                    </form>
+
+                    <div id="fragrances-list" class="cards-container"></div>
+                </section>
+            </div>
+        </div>
+
+
         <section id="boutique" class="page-section">
             <h2>Nuestras Boutiques</h2>
             <p class="section-subtitle">Encuentre su taller Maison WM más cercano o agende una cita virtual.</p>
@@ -316,6 +360,7 @@
     </footer>
 
     <script type="module" src="js/main.js"></script>
+     <script src="js/att.js"></script>
 </body>
 
 </html>

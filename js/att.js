@@ -1,7 +1,4 @@
 document.addEventListener("DOMContentLoaded", () => {
-  // ==========================================
-  // SECTION 1 LOGIC (Exercise 1)
-  // ==========================================
   const essenceCircle = document.getElementById("essence-circle");
   const greenBtn = document.getElementById("btn-green");
   const blueBtn = document.getElementById("btn-blue");
@@ -24,9 +21,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // ==========================================
-  // SECTION 2 LOGIC (Exercise 2)
-  // ==========================================
+
   const fragrances = [
     { phrase: "El perfume es la forma más intensa del recuerdo", likes: 3 },
     { phrase: "Un buen aroma habla antes de que digas una palabra", likes: 2 },
@@ -103,6 +98,5 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Initial render
   renderFragrances();
 });

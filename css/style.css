@@ -1,0 +1,617 @@
+/* 1. Basic setup (mobile first) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", Georgia, serif;
+    background-color: #faf8f5;
+    color: #24382a;
+    line-height: 1.6;
+    text-align: center;
+}
+
+h1,
+h2,
+h3 {
+    font-weight: 400;
+}
+
+a {
+    color: #1a2721;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #7a5f2a;
+}
+
+/* Google icons */
+.material-symbols-outlined {
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24;
+    font-size: 1.8rem;
+    color: #1a2721;
+}
+
+.main-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5dfd5;
+}
+
+.header-body {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.25rem;
+}
+
+.brand {
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.brand-crest {
+    width: 60px;
+    height: auto;
+}
+
+.brand-text {
+    text-align: left;
+}
+
+.brand-title {
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    line-height: 1.1;
+    color: #7a5f2a;
+}
+
+.brand-subtitle {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    color: #6e0f0f;
+}
+
+.main-nav {
+    display: none;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.main-nav a {
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.header-icons a {
+    margin: 0 0.5rem;
+}
+
+/* Hamburger button: */
+.menu-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* 3. Buttons  */
+.button {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.75rem 1.75rem;
+    background-color: #1a2721;
+    color: #ffffff;
+    border: 1px solid #1a2721;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* Hover: the button inverts its colors */
+.button:hover {
+    background-color: #ffffff;
+    color: #1a2721;
+}
+
+/* 4. Sections */
+.page-section {
+    padding: 3.5rem 1.25rem;
+}
+
+.alternate-background {
+    background-color: #f3ece1;
+}
+
+.page-section h2 {
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+}
+
+.section-icon {
+    font-size: 2.5rem;
+    color: #7a5f2a;
+}
+
+.section-subtitle {
+    margin-bottom: 2rem;
+    font-style: italic;
+    color: #555555;
+}
+
+/* Hero */
+.hero {
+    padding: 5rem 1.25rem;
+    background-color: #f3ece1;
+    border-bottom: 1px solid #e5dfd5;
+}
+
+.hero-tagline {
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    color: #7a5f2a;
+}
+
+.hero h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+    margin: 1rem 0;
+}
+
+.hero-description {
+    max-width: 30rem;
+    margin: 0 auto 1rem auto;
+    font-style: italic;
+    color: #555555;
+}
+
+/* 5. Cards  */
+.card-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    padding: 2rem 1.5rem;
+    background-color: #ffffff;
+    border: 1px solid #e5dfd5;
+}
+
+.card:hover {
+    outline: 2px solid #7a5f2a;
+}
+
+.card h3 {
+    margin-bottom: 0.5rem;
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    color: #7a5f2a;
+}
+
+.history-date {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #7a5f2a;
+}
+
+.price-amount {
+    font-size: 2.2rem;
+    margin: 1rem 0;
+}
+
+.premium-card {
+    border: 2px solid #7a5f2a;
+}
+
+.card mark {
+    padding: 2px 12px;
+    background-color: #7a5f2a;
+    color: #ffffff;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* 6. Gallery: 1 column on mobile */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2.5rem 1.25rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery-item {
+    width: 100%;
+}
+
+.gallery-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 0.75rem;
+    border: 1px solid #e5dfd5;
+}
+
+.gallery-item img:hover {
+    outline: 3px solid #7a5f2a;
+}
+
+/* Next collection */
+.new-collection {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.new-collection img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 0.75rem;
+    border: 1px solid #e5dfd5;
+}
+
+.new-collection img:hover {
+    outline: 3px solid #7a5f2a;
+}
+
+.new-collection h3 {
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.gallery-item h3 {
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* 7. Notes list and specifications table */
+.notes-box {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 1.5rem;
+    background-color: #ffffff;
+    border: 1px solid #e5dfd5;
+    text-align: left;
+}
+
+dt {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #7a5f2a;
+}
+
+dd {
+    padding-bottom: 1rem;
+    color: #555555;
+    border-bottom: 1px dashed #e5dfd5;
+}
+
+.specs-table {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border: 1px solid #e5dfd5;
+    font-size: 0.8rem;
+}
+
+.specs-table caption {
+    padding-bottom: 0.75rem;
+    font-style: italic;
+    color: #555555;
+}
+
+.specs-table th {
+    padding: 0.5rem;
+    background-color: #1a2721;
+    color: #ffffff;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.specs-table td {
+    padding: 0.5rem;
+    border-bottom: 1px solid #e5dfd5;
+}
+
+.specs-table tbody tr:nth-child(even) {
+    background-color: #faf8f5;
+}
+
+.specs-table tbody tr:hover {
+    background-color: #f3ece1;
+}
+
+.specs-table tfoot td {
+    font-style: italic;
+    text-align: center;
+}
+
+/* Catalo */
+.catalog-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1.5rem;
+    background-color: #ffffff;
+    border: 1px solid #e5dfd5;
+    text-align: left;
+}
+
+.form-field label {
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.form-field input,
+.form-field select {
+    width: 100%;
+    padding: 0.6rem;
+    font-family: inherit;
+    font-size: 1rem;
+    border: 1px solid #e5dfd5;
+}
+
+.form-field input:focus,
+.form-field select:focus {
+    outline: 2px solid #7a5f2a;
+}
+
+.cancel-button {
+    display: none;
+    background-color: #6e0f0f;
+    border-color: #6e0f0f;
+}
+
+.form-error {
+    min-height: 1.6rem;
+    margin: 0.75rem 0;
+    color: #a00000;
+}
+
+.table-button {
+    margin-top: 0;
+    padding: 0.3rem 0.75rem;
+    font-size: 0.7rem;
+}
+
+/* 8. Contact */
+address {
+    font-style: normal;
+}
+
+address p {
+    margin-bottom: 0.5rem;
+}
+
+.guarantee-panel {
+    padding: 1.5rem;
+    background-color: #ffffff;
+    border-top: 1px solid #e5dfd5;
+    border-bottom: 1px solid #e5dfd5;
+    font-style: italic;
+}
+
+.guarantee-panel h2 {
+    font-size: 1.3rem;
+    font-weight: 400;
+}
+
+.main-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2rem 1.25rem;
+    background-color: #1a2721;
+    color: #ffffff;
+    font-size: 0.85rem;
+}
+
+.main-footer a {
+    color: #ffffff;
+    margin: 0 0.75rem;
+}
+
+.main-footer a:hover {
+    color: #d4b46a;
+}
+
+@media screen and (min-width: 768px) {
+    .header-body {
+        padding: 1.5rem 2.5rem;
+    }
+
+    .brand-crest {
+        width: 70px;
+    }
+
+    .menu-button {
+        display: none;
+    }
+
+    .catalog-form {
+        flex-direction: row;
+        flex-wrap: wrap;
+        padding: 2rem;
+    }
+
+    .form-field {
+        flex-grow: 1;
+        flex-basis: 40%;
+    }
+
+    .main-nav {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem 1.5rem;
+    }
+
+    .page-section {
+        padding: 5rem 2.5rem;
+    }
+
+    .page-section h2 {
+        font-size: 2rem;
+    }
+
+    .hero {
+        padding: 7rem 2.5rem;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+
+    /* Two cards per row */
+    .card-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card {
+        flex-grow: 1;
+        flex-basis: 40%;
+    }
+
+    /* Two photos per row */
+    .gallery-item {
+        width: calc((100% - 1.25rem) / 2);
+    }
+
+    .notes-box {
+        padding: 2.5rem;
+    }
+
+    .specs-table {
+        font-size: 0.95rem;
+    }
+
+    .specs-table th,
+    .specs-table td {
+        padding: 0.9rem;
+    }
+
+    .main-footer {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 2rem 2.5rem;
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .header-body {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 1.5rem 4rem;
+    }
+
+    .brand-crest {
+        width: 80px;
+    }
+
+    .brand-title {
+        font-size: 2.2rem;
+    }
+
+    .main-nav {
+        flex-wrap: nowrap;
+        gap: 0.5rem 2rem;
+        padding-top: 1.25rem;
+    }
+
+    .header-icons {
+        padding-top: 1rem;
+    }
+
+    .catalog-form {
+        flex-wrap: nowrap;
+    }
+
+    .form-field {
+        flex-basis: 0;
+    }
+
+    .page-section {
+        padding: 6rem 4rem;
+    }
+
+    .page-section h2 {
+        font-size: 2.4rem;
+    }
+
+    .hero {
+        padding: 9rem 4rem;
+    }
+
+    .hero h1 {
+        font-size: 3.6rem;
+    }
+
+    .hero-description {
+        max-width: 38rem;
+        font-size: 1.2rem;
+    }
+
+    /* All cards in one row */
+    .card-list {
+        flex-wrap: nowrap;
+    }
+
+    .card {
+        flex-basis: 0;
+    }
+
+    .pricing-list {
+        max-width: 900px;
+    }
+
+    /* Three photos per row: 2 gaps of 1.25rem = 2.5rem */
+    .gallery-item {
+        width: calc((100% - 2.5rem) / 3);
+    }
+
+    .notes-box {
+        max-width: 800px;
+        padding: 3rem;
+    }
+
+    .specs-table {
+        font-size: 1.05rem;
+    }
+
+    .specs-table th,
+    .specs-table td {
+        padding: 1.25rem;
+    }
+
+    .main-footer {
+        justify-content: space-around;
+        padding: 2.5rem 4rem;
+        font-size: 0.95rem;
+    }
+}
